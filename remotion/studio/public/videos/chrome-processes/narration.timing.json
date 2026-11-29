@@ -1,0 +1,67 @@
+[
+ {
+  "s": 0.15,
+  "e": 3.165,
+  "text": "Your browser is dozens of programs pretending to be one."
+ },
+ {
+  "s": 3.485,
+  "e": 5.126,
+  "text": "Open your task manager and count."
+ },
+ {
+  "s": 5.446,
+  "e": 8.09,
+  "text": "Chrome runs different websites in separate processes,"
+ },
+ {
+  "s": 8.41,
+  "e": 9.667,
+  "text": "each walled off from the others."
+ },
+ {
+  "s": 9.987,
+  "e": 11.149,
+  "text": "If one site crashes,"
+ },
+ {
+  "s": 11.469,
+  "e": 12.896,
+  "text": "only its own tab goes down."
+ },
+ {
+  "s": 13.216,
+  "e": 14.723,
+  "text": "If a malicious page breaks in,"
+ },
+ {
+  "s": 15.043,
+  "e": 16.478,
+  "text": "it's stuck inside a sandbox."
+ },
+ {
+  "s": 16.798,
+  "e": 17.894,
+  "text": "The price is memory."
+ },
+ {
+  "s": 18.214,
+  "e": 20.036,
+  "text": "Every process carries its own engine"
+ },
+ {
+  "s": 20.356,
+  "e": 21.559,
+  "text": "for drawing web pages."
+ },
+ {
+  "s": 21.879,
+  "e": 24.192,
+  "text": "That's a big part of why Chrome looks so hungry."
+ },
+ {
+  "s": 24.512,
+  "e": 26.349,
+  "text": "You're paying for walls between your tabs."
+ }
+]

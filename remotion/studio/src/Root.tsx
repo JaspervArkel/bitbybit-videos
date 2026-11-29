@@ -19,6 +19,7 @@ import { CoyoteTime, COYOTE_TIME_FRAMES } from "./videos/coyote-time/CoyoteTime"
 import { AiTemperature, AI_TEMPERATURE_FRAMES } from "./videos/ai-temperature/AiTemperature";
 import { MicrowaveWifi, MICROWAVE_WIFI_FRAMES } from "./videos/microwave-wifi/MicrowaveWifi";
 import { Quartz32768, QUARTZ_32768_FRAMES } from "./videos/quartz-32768/Quartz32768";
+import { ChromeProcesses, CHROME_PROCESSES_FRAMES } from "./videos/chrome-processes/ChromeProcesses";
 import { TERABYTE_931_FRAMES, Terabyte931 } from "./videos/terabyte-931/Terabyte931";
 
 // One <Composition> per video. id = backlog slug in PascalCase.
@@ -41,6 +42,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AiTemperature" component={AiTemperature} durationInFrames={AI_TEMPERATURE_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="MicrowaveWifi" component={MicrowaveWifi} durationInFrames={MICROWAVE_WIFI_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="Quartz32768" component={Quartz32768} durationInFrames={QUARTZ_32768_FRAMES} fps={FPS} width={1080} height={1920} />
+    <Composition id="ChromeProcesses" component={ChromeProcesses} durationInFrames={CHROME_PROCESSES_FRAMES} fps={FPS} width={1080} height={1920} />
     {/* long-form (16:9) */}
     <Composition id="IntMax" component={IntMax} durationInFrames={INT_MAX_FRAMES} fps={FPS} width={1920} height={1080} />
     <Still id="IntMaxThumb" component={IntMaxThumb} width={1280} height={720} />

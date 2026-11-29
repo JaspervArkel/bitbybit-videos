@@ -1,0 +1,21 @@
+{
+ "title": "Why Chrome eats your memory",
+ "captions": [
+  {"text": "Your browser is !dozens of programs! pretending to be *one.*", "hide": true},
+  {"text": "Open your *task manager* and count."},
+  {"text": "Chrome runs different websites in *separate processes,*"},
+  {"text": "each *walled off* from the others."},
+  {"text": "If one site !crashes,!"},
+  {"text": "only *its own tab* goes down."},
+  {"text": "If a !malicious page! breaks in,"},
+  {"text": "it's stuck inside a *sandbox.*"},
+  {"text": "The price is !memory.!"},
+  {"text": "Every process carries its own *engine*"},
+  {"text": "for drawing web pages."},
+  {"text": "That's a big part of why Chrome looks so !hungry.!"},
+  {"text": "You're paying for *walls* between your tabs."}
+ ],
+ "cover": 0.5,
+ "tail": 2.4,
+ "check": "29 Nov run: no real desktop Chrome reachable (cloud session; proxy blocks real sites). Local test: Playwright Chromium (headless, --site-per-process forced on, as in desktop Chrome), 10 tabs on 10 different sites, each embedding 3 third-party frames from 6 shared embed sites -> 22 OS processes (1 browser, 2 zygote, 1 GPU, 1 network service, 17 renderers). Without embeds: 16. Desktop Chrome adds crash handlers, storage/audio services and one process per extension, so 22 is a lower bound. On screen: our measured 22, labelled as our 10-tab test."
+}
