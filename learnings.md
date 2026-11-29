@@ -83,3 +83,4 @@ Each backlog entry's `post_time` decides when it goes out: "18:00" = 18:00 Europ
 2026-11-26 scheduled ai-temperature 18:00 implication
 2026-11-27 scheduled microwave-wifi 18:00 implication
 2026-11-28 scheduled quartz-32768 18:00 implication
+2026-11-29 scheduled chrome-processes 18:00 implication

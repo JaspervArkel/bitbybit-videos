@@ -482,18 +482,20 @@
   ],
   "check": "Screenshot a real Chrome Task Manager with ~10 tabs and confirm 'dozens' of processes before using the number on screen.",
   "hook_type": "counterintuitive_claim",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "implication",
   "post_time": "18:00",
   "visual_plan": "remotion: browser window splitting into walled process boxes+task manager list+RAM bar",
   "script": "Your browser is dozens of programs pretending to be one. Open your task manager and count. Chrome runs different websites in separate processes, each walled off from the others. If one site crashes, only its own tab goes down. If a malicious page breaks in, it's stuck inside a sandbox. The price is memory. Every process carries its own engine for drawing web pages. That's a big part of why Chrome looks so hungry. You're paying for walls between your tabs.",
-  "status": "rendered",
+  "status": "scheduled",
   "format": "remotion",
   "words": 81,
   "hook_score": 28.2,
   "proposed_by": "weekly review 2026-11-15",
   "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
   "approved_on": "2026-11-23",
-  "check_result": "29 Nov: no real desktop Chrome reachable from the cloud run. Local Chromium test (site isolation on, 10 tabs on 10 sites, each embedding 3 third-party frames from 6 shared embed sites) = 22 OS processes (16 without embeds); desktop Chrome adds crash handlers, services and extensions, so 22 is a lower bound. On screen: '22 processes · 10 tabs (our test)'."
+  "check_result": "29 Nov: no real desktop Chrome reachable from the cloud run. Local Chromium test (site isolation on, 10 tabs on 10 sites, each embedding 3 third-party frames from 6 shared embed sites) = 22 OS processes (16 without embeds); desktop Chrome adds crash handlers, services and extensions, so 22 is a lower bound. On screen: '22 processes · 10 tabs (our test)'.",
+  "length_s": 28.8,
+  "visual": "remotion: browser window+fan of process cards+task manager list (22 rows)+3 split process boxes+walls+crash face+malware bug+sandbox cage+memory bar+10 engine gears+tabs with walls"
  },
  {
   "n": 20,

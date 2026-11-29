@@ -300,5 +300,18 @@
   "note": "implication ending (default; E6 readout pending 29 Nov): takeaway '2^15 vibrations = 1 SECOND' on the hearing axis. 18:00 per entry post_time. 36.4 s (narration 34.2 s, over the 25-32 s target; approved script not cut). hook_type scale_analogy. Hook counter runs at true speed (32,768/s, wraps + second-hand tick each second). beats.py flags: beat 1 4.4 s and no number (spoken '32,768' not counted as digits), beats 1/7 >4 s, no loop, 5.3 s over target. IG caption ONE ASK warn left on purpose (implication).",
   "video": "https://raw.githubusercontent.com/JaspervArkel/bitbybit-videos/main/out/2026-11-28-quartz-32768/bitbybit-quartz-32768.mp4",
   "format": "remotion"
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "chrome-processes",
+  "scheduled": "2026-11-29T18:00:00+01:00",
+  "buffer": {
+   "youtube": "6b0c20f9c0909a51061ad238",
+   "instagram": "6b0c20fa6bb6589bea78361f",
+   "tiktok": "6b0c20fad3271b9fa21ef085"
+  },
+  "note": "implication ending (default; E6 readout pending 29 Nov review): ends on tabs with walls + per-tab memory blocks, takeaway 'Your memory pays for WALLS'. 18:00 per entry post_time. 28.8 s. hook_type counterintuitive_claim (approved before rule 10; 1st of the week). Check: no real desktop Chrome reachable; local Chromium test (site isolation on, 10 tabs/10 sites, 3 embeds each from 6 sites) = 22 processes, shown on screen as '(our test)'. beats.py flags: beat 1 3.6 s and no number, beats 1-3 not concrete, no loop; length on target (29.5 s est.). IG caption ONE ASK warn left on purpose (implication).",
+  "video": "https://raw.githubusercontent.com/JaspervArkel/bitbybit-videos/main/out/2026-11-29-chrome-processes/bitbybit-chrome-processes.mp4",
+  "format": "remotion"
  }
 ]
