@@ -529,7 +529,7 @@
   ],
   "check": "Confirm the 30 June 2012 date on a primary source (IERS Bulletin C 43) before building.",
   "hook_type": "impossible_result",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "loop",
   "post_time": "18:00",
   "visual_plan": "remotion: big clock face with 61 ticks+seconds counter 59->60+server rack overheating",
   "script": "This minute had 61 seconds. On June 30, 2012, official clocks went from 23:59:59 to 23:59:60. A leap second, added because Earth's spin doesn't keep perfect time. Lots of software assumed a minute can't have 61 seconds. A Linux bug left servers spinning at full power, and Reddit, LinkedIn and an airline booking system went down. Google now smears the extra second across many hours, so its clocks never show sixty. And timekeepers have voted to scrap leap seconds by 2035.",
@@ -538,8 +538,9 @@
   "words": 81,
   "hook_score": 47.6,
   "proposed_by": "weekly review 2026-11-15",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
-  "approved_on": "2026-11-23"
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
  },
  {
   "n": 21,
@@ -570,7 +571,7 @@
   ],
   "check": "Tear the corner WITHOUT a finder pattern (bottom-right) and test-scan the exact on-screen code at level H. '30%' is of codewords, not area: keep the wording 'of the data'.",
   "hook_type": "impossible_result",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "implication",
   "post_time": "18:00",
   "visual_plan": "remotion: QR code tearing+phone scanner+highlighted check blocks rebuilding",
   "script": "Rip off a corner. The QR code still scans. Next to your link, a QR code stores extra check data, made with math called Reed-Solomon codes. That data is spread across the whole square, so the scanner can rebuild pieces that are missing. At the highest setting, up to thirty percent of the data can be restored. That's why a logo in the middle doesn't break it. Just don't touch the big squares in the other three corners. The scanner needs them.",
@@ -579,8 +580,9 @@
   "words": 82,
   "hook_score": 52.4,
   "proposed_by": "weekly review 2026-11-15",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
-  "approved_on": "2026-11-23"
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
  },
  {
   "n": 22,
@@ -619,11 +621,12 @@
   "words": 85,
   "status": "approved",
   "format": "remotion",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "loop",
   "post_time": "18:00",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
   "proposed_by": "weekly review 2026-11-22",
-  "approved_on": "2026-11-23"
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
  },
  {
   "n": 23,
@@ -660,11 +663,12 @@
   "words": 81,
   "status": "approved",
   "format": "remotion",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "implication",
   "post_time": "18:00",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
   "proposed_by": "weekly review 2026-11-22",
-  "approved_on": "2026-11-23"
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
  },
  {
   "n": 24,
@@ -703,11 +707,12 @@
   "words": 85,
   "status": "approved",
   "format": "remotion",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "loop",
   "post_time": "18:00",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
   "proposed_by": "weekly review 2026-11-22",
-  "approved_on": "2026-11-23"
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
  },
  {
   "n": 25,
@@ -746,11 +751,12 @@
   "words": 82,
   "status": "approved",
   "format": "remotion",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "implication",
   "post_time": "18:00",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
   "proposed_by": "weekly review 2026-11-22",
-  "approved_on": "2026-11-23"
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
  },
  {
   "n": 26,
@@ -788,11 +794,12 @@
   "words": 85,
   "status": "approved",
   "format": "remotion",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "loop",
   "post_time": "18:00",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
   "proposed_by": "weekly review 2026-11-22",
-  "approved_on": "2026-11-23"
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
  },
  {
   "n": 27,
@@ -834,11 +841,12 @@
   "words": 85,
   "status": "approved",
   "format": "remotion",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "implication",
   "post_time": "18:00",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
   "proposed_by": "weekly review 2026-11-22",
-  "approved_on": "2026-11-23"
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
  },
  {
   "n": 28,
@@ -876,10 +884,305 @@
   "words": 80,
   "status": "approved",
   "format": "remotion",
-  "ending": "pending: E6 readout at the 29 Nov review (comment_prompt vs implication); default implication",
+  "ending": "loop",
   "post_time": "18:00",
-  "post_time_note": "E7 readout pending (19-25 Nov at 01:00+1 vs 12-18 Nov at 18:00); a later review may switch this",
+  "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
   "proposed_by": "weekly review 2026-11-22",
-  "approved_on": "2026-11-23"
+  "approved_on": "2026-11-23",
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
+ },
+ {
+  "n": 29,
+  "date": "2026-12-09",
+  "slug": "pacman-256",
+  "title": "Pac-Man's level 256 breaks the screen in half",
+  "pillar": "C",
+  "hook": "Level 256 of Pac-Man breaks the game in half.",
+  "hook_options": [
+   {
+    "formula": "impossible result",
+    "text": "Level 256 of Pac-Man breaks the game in half.",
+    "score": 50.6
+   },
+   {
+    "formula": "22 Contrarian Flip",
+    "text": "Pac-Man has no ending. It has a bug.",
+    "score": 59.6
+   },
+   {
+    "formula": "26 The Superlative",
+    "text": "Only one Pac-Man level can't be beaten.",
+    "score": 66.2
+   }
+  ],
+  "hook_choice_note": "Picked over the higher-scoring 'Only one level can't be beaten' because rule 10 caps counterintuitive claims and rule 1/3 want the broken screen shown and stated.",
+  "sources": [
+   "https://tcrf.net/Bugs:Pac-Man_(Arcade) (level counter is one byte; on level 256 the fruit-drawing routine overflows and draws garbage over the right half of the maze; the level cannot be completed)",
+   "https://giantbomb.com/wiki/Concepts/Kill_Screen (Pac-Man's split-screen kill screen at level 256)"
+  ],
+  "check": "Confirm on TCRF how the overflow happens: the counter is 0-based (level 256 is stored as 255) and the fruit routine increments it to 0, then draws far too many icons. Keep the spoken wording 'rolls over to zero' only if that matches; otherwise say 'that count overflows'. Show the real split-screen layout, not a copy of the Namco artwork (draw our own maze and our own ghost-free garbage tiles).",
+  "hook_type": "impossible_result",
+  "visual_plan": "remotion: our own maze (no Namco characters) with a level byte counter 254→255→0+fruit row overflowing into garbage tiles across the right half+uneaten dots glowing",
+  "hook_score": 50.6,
+  "script": "Level 256 of Pac-Man breaks the game in half. The game stores your level in one byte, eight bits, which can only count from 0 to 255. On level 256 that byte rolls over to zero. The routine that draws the fruit icons at the bottom then loops far too many times. It sprays garbage tiles across the right half of the maze. The dots hidden under that mess can never be eaten. So the level can't be cleared. That's the real end of Pac-Man.",
+  "words": 85,
+  "status": "proposed",
+  "format": "remotion",
+  "ending": "implication",
+  "post_time": "18:00",
+  "proposed_by": "weekly review 2026-11-29",
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+ },
+ {
+  "n": 30,
+  "date": "2026-12-10",
+  "slug": "xerox-numbers",
+  "title": "The copier that changed the numbers on a building plan",
+  "pillar": "F",
+  "hook": "The scan looked perfect. The numbers were wrong.",
+  "hook_options": [
+   {
+    "formula": "impossible result",
+    "text": "A copier changed the numbers on a building plan.",
+    "score": 30.0
+   },
+   {
+    "formula": "impossible result",
+    "text": "Scan this plan, and three rooms get the same size.",
+    "score": 44.0
+   },
+   {
+    "formula": "13 Before And After, On Screen",
+    "text": "The scan looked perfect. The numbers were wrong.",
+    "score": 52.4
+   }
+  ],
+  "sources": [
+   "https://dkriesel.com/en/blog/2013/0802_xerox-workcentres_are_switching_written_numbers_when_scanning (Kriesel's original finding, 2013: Xerox WorkCentre scans of a floor plan with room areas swapped; JBIG2 pattern matching reuses similar-looking patches)",
+   "https://www.computerworld.com/article/1396837/xerox-scanners-found-to-sometimes-alter-numbers.html (Xerox confirms; certain compression settings can produce copies that differ from the original)",
+   "https://www.theregister.com/2013/08/06/xerox_copier_flaw_means_dodgy_numbers_and_dangerous_designs/ (Xerox patch)"
+  ],
+  "check": "Confirm on Kriesel's blog that three rooms of different sizes all showed 14.13 m² in the scan, and the original values (believed 14.13, 21.11, 17.42). If it differs, use his exact example; do not invent values. Say 'a Xerox copier' (WorkCentre), year 2013.",
+  "hook_type": "impossible_result",
+  "visual_plan": "remotion: floor plan with three rooms and their areas→page sliced into a grid of patches→matching patches collapse into one stored patch→'14.13' stamped onto all three rooms, crisp",
+  "hook_score": 52.4,
+  "script": "The scan looked perfect. The numbers were wrong. In 2013, computer scientist David Kriesel scanned a building plan on a Xerox copier. Three rooms of different sizes all came out as 14.13 square meters. To make files smaller, the copier cut the page into tiny patches. When two patches looked alike, it stored one and reused it. So digits from one room were pasted onto the others, sharp and clean. Xerox shipped a fix. Nothing on the page looked broken. That was the danger.",
+  "words": 84,
+  "status": "proposed",
+  "format": "remotion",
+  "ending": "loop",
+  "post_time": "18:00",
+  "proposed_by": "weekly review 2026-11-29",
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+ },
+ {
+  "n": 31,
+  "date": "2026-12-11",
+  "slug": "chip-19-billion",
+  "title": "19 billion switches on one phone chip",
+  "pillar": "E",
+  "hook": "19 billion switches fit on this fingernail-sized chip.",
+  "hook_options": [
+   {
+    "formula": "23 The Statistic",
+    "text": "19 billion switches fit on this fingernail-sized chip.",
+    "score": 50.6
+   },
+   {
+    "formula": "scale analogy",
+    "text": "This chip has more switches than Earth has people.",
+    "score": 39.2
+   },
+   {
+    "formula": "scale analogy",
+    "text": "Every person on Earth could get two switches from this chip.",
+    "score": 47.0
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Apple_A17_Pro (A17 Pro, iPhone 15 Pro: 19 billion transistors, TSMC 3 nm)",
+   "https://www.engadget.com/apple-unveils-a17-pro-a-3nm-chip-powering-iphone-15-pro-182113747.html (Apple's 19 billion transistor figure)",
+   "https://population.un.org/wpp/ (world population about 8.2 billion)"
+  ],
+  "check": "Check die area (about 104 mm², e.g. TechInsights) and recompute 'about a thousand across a hair': 19e9 / 104 mm² ≈ 183 M/mm² → ~74 nm spacing; a 70–80 µm hair → ~1,000. If the die figure differs, adjust or drop the hair line. Do not claim transistors are 3 nm wide. 'Fingernail-sized' = roughly 1 cm × 1 cm.",
+  "hook_type": "scale_analogy",
+  "visual_plan": "remotion: chip on a fingertip zooming in through layers to a grid of on/off switches; population counter (8 billion people icons) vs transistor counter (19 billion) side by side; hair cross-section with ~1,000 switches lined up",
+  "hook_score": 50.6,
+  "script": "19 billion switches fit on this fingernail-sized chip. Apple's A17 Pro, from the iPhone 15 Pro, holds about 19 billion transistors. Earth has about 8 billion people, so everyone could get two. A transistor is a tiny switch. On means 1, off means 0. Billions of them flipping in step add numbers, draw your screen and play your music. They are packed so tightly that about a thousand fit side by side across one human hair. Your phone is a city of switches.",
+  "words": 83,
+  "status": "proposed",
+  "format": "remotion",
+  "ending": "implication",
+  "post_time": "18:00",
+  "proposed_by": "weekly review 2026-11-29",
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+ },
+ {
+  "n": 32,
+  "date": "2026-12-12",
+  "slug": "file-sort-10",
+  "title": "Why file 10 comes before file 2",
+  "pillar": "D",
+  "hook": "10 comes before 2, and your computer means it.",
+  "hook_options": [
+   {
+    "formula": "everyday mystery",
+    "text": "Your computer just put file 10 before file 2.",
+    "score": 65.2
+   },
+   {
+    "formula": "2 Negative Command",
+    "text": "Stop numbering files 1, 2, 3. Use 01.",
+    "score": 83.2
+   },
+   {
+    "formula": "impossible result",
+    "text": "10 comes before 2, and your computer means it.",
+    "score": 84.4
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Natural_sort_order (plain string sorting compares character by character, so 'file10' sorts before 'file2'; natural sort treats digit runs as numbers; Windows Explorer uses natural sorting)",
+   "https://www.gnu.org/software/coreutils/manual/html_node/Version-sort-overview.html (default sort vs version sort of names with numbers)"
+  ],
+  "check": "Demo with a real `ls` / Python sorted() output for file1..file12 and show Explorer-style natural order. Keep 'many programs' (not 'all'). Confirm Windows Explorer natural sorting on the Wikipedia page or Microsoft docs (StrCmpLogicalW).",
+  "hook_type": "everyday_mystery",
+  "visual_plan": "remotion: file list sorting itself wrongly (1, 10, 11, 12, 2, 3) with a character-by-character comparison cursor; then digit runs merge into number blocks and the list re-sorts; leading zeros slide in",
+  "hook_score": 84.4,
+  "script": "10 comes before 2, and your computer means it. Many programs sort file names as text, not numbers, comparing one character at a time from the left. File 10 and file 2 differ at the first digit. 1 beats 2. So file 10 wins. The program never reads 10 as ten. Windows Explorer avoids this with natural sorting, which treats a run of digits as one whole number. Everywhere else, add leading zeros: 01, 02, 10. Then text order and number order agree.",
+  "words": 83,
+  "status": "proposed",
+  "format": "remotion",
+  "ending": "loop",
+  "post_time": "18:00",
+  "proposed_by": "weekly review 2026-11-29",
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+ },
+ {
+  "n": 33,
+  "date": "2026-12-13",
+  "slug": "ai-clocks-1010",
+  "title": "Why AI clocks show 10:10",
+  "pillar": "B",
+  "hook": "Ask an AI for 3:45. You'll often get 10:10.",
+  "hook_options": [
+   {
+    "formula": "impossible result",
+    "text": "Ask an AI for 3:45. You'll often get 10:10.",
+    "score": 54.8
+   },
+   {
+    "formula": "everyday mystery",
+    "text": "AI-drawn clocks are stuck at 10:10.",
+    "score": 47.0
+   },
+   {
+    "formula": "everyday mystery",
+    "text": "Every AI clock shows the same time.",
+    "score": 30.0
+   }
+  ],
+  "hook_choice_note": "Kept 'often': current models do not fail every time, and rule 8 never trades accuracy for an unhedged hook.",
+  "sources": [
+   "https://arxiv.org/pdf/2610.11320 ('It's Always 10:10: Reference Images Break a Bias That Prompts Only Dent', 2026: image models default to 10:10; prompt changes barely help, reference images do)",
+   "https://www.popsci.com/technology/ai-making-clocks/ (why image models fail at clock times; watch advertising sets hands at 10:10)",
+   "https://www.digitalcameraworld.com/tech/artificial-intelligence/why-are-ai-generated-images-of-clocks-always-set-to-10-past-10-i-think-i-know-the-answer (product photos at 10:10 frame the logo and look like a smile)"
+  ],
+  "check": "Read the arXiv paper's abstract and confirm both claims in the last two sentences (prompting barely shifts the hands; a reference image does) and the year. If the paper says something weaker, soften the line, never strengthen it. On screen, draw our own clock faces; do not use real AI outputs unless generated and labelled.",
+  "hook_type": "everyday_mystery",
+  "visual_plan": "remotion: prompt box '3:45' → clock face snapping to 10:10; wall of product-photo clocks all at 10:10 with a smile curve traced over the hands; histogram of hand positions with 10:10 towering; prompt tweaks barely nudge, example image moves the hands",
+  "hook_score": 54.8,
+  "script": "Ask an AI for 3:45. You'll often get 10:10. Image models learn from millions of pictures, and product photos of watches and clocks are nearly always set to 10:10. The hands frame the logo and look like a smile. The model never learned to read time. It learned what clocks usually look like. So the most common picture wins, even when you ask for another time. A 2026 study found that changing the prompt barely moved the hands. Showing it an example image did.",
+  "words": 84,
+  "status": "proposed",
+  "format": "remotion",
+  "ending": "implication",
+  "post_time": "18:00",
+  "proposed_by": "weekly review 2026-11-29",
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+ },
+ {
+  "n": 34,
+  "date": "2026-12-14",
+  "slug": "flag-emoji-letters",
+  "title": "Every flag emoji is secretly two letters",
+  "pillar": "A",
+  "hook": "There's no Dutch flag in Unicode. Just N and L.",
+  "hook_options": [
+   {
+    "formula": "everyday mystery",
+    "text": "This flag emoji is secretly two letters.",
+    "score": 44.0
+   },
+   {
+    "formula": "22 Contrarian Flip",
+    "text": "There's no Dutch flag in Unicode. Just N and L.",
+    "score": 62.6
+   },
+   {
+    "formula": "impossible result",
+    "text": "Windows shows this flag as two letters.",
+    "score": 44.0
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Regional_indicator_symbol (26 regional indicator symbols A–Z; a pair matching an ISO 3166-1 country code is shown as that country's flag; otherwise shown as letters)",
+   "https://blog.emojipedia.org/emoji-flags-explained (flags are not single characters; platforms decide whether to draw them)",
+   "https://answers.microsoft.com/en-us/windows/forum/all/country-emoji-for-windows/78a3e92b-02a8-4e7c-814e-c1c0596eaf4e (Windows shows country flag emoji as two letters)"
+  ],
+  "check": "Confirm Windows 11's Segoe UI Emoji still has no country flags (shows letter pairs) as of posting. Code points on screen: U+1F1F3 (N) + U+1F1F1 (L). Draw the flag ourselves; no platform emoji artwork.",
+  "hook_type": "everyday_mystery",
+  "visual_plan": "remotion: chat bubble with a Dutch flag that splits into two boxed letters N + L with their code points; keyboard of 26 boxed letters; phone vs Windows window receiving the same two characters, one draws a flag, one shows NL",
+  "hook_score": 62.6,
+  "script": "There's no Dutch flag in Unicode. Just N and L. Unicode, the standard that gives every character a number, has no single code for any country flag. Instead it has 26 special letters, A to Z. Your phone sends two of them: N and L, the country code for the Netherlands. When the font sees that pair, it draws the flag. If it can't, you see the letters. Windows does exactly that, because its emoji font has no country flags. Your flag is a spelling.",
+  "words": 85,
+  "status": "proposed",
+  "format": "remotion",
+  "ending": "loop",
+  "post_time": "18:00",
+  "proposed_by": "weekly review 2026-11-29",
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+ },
+ {
+  "n": 35,
+  "date": "2026-12-15",
+  "slug": "remote-camera-ir",
+  "title": "Your phone camera sees your TV remote blink",
+  "pillar": "E",
+  "hook": "Your eyes can't see this remote blinking. Your camera can.",
+  "hook_options": [
+   {
+    "formula": "impossible result",
+    "text": "Your eyes can't see this remote blinking. Your camera can.",
+    "score": 77.8
+   },
+   {
+    "formula": "18 Cold Open Demo",
+    "text": "Point your TV remote at your phone camera.",
+    "score": 37.8
+   },
+   {
+    "formula": "23 The Statistic",
+    "text": "Your TV remote blinks 38,000 times a second. Invisibly.",
+    "score": 51.2
+   }
+  ],
+  "sources": [
+   "https://www.sony.co.uk/electronics/support/articles/00025283 (Sony support: test an infrared remote by pointing it at a smartphone camera and watching for light)",
+   "https://en.wikipedia.org/wiki/Infrared_cut-off_filter (silicon camera sensors are sensitive to near-infrared; cameras add IR-cut filters)",
+   "https://en.wikipedia.org/wiki/Consumer_IR (remotes send button codes as patterns of infrared pulses, typically modulated around 38 kHz)"
+  ],
+  "check": "Keep 'some gets through' (many phones block a lot; front cameras often show it more). Colour of the flicker varies by phone: keep 'purple-white' only as the typical look, or say 'the tip lights up'. Pulse pattern on screen labelled 'example'.",
+  "hook_type": "impossible_result",
+  "visual_plan": "remotion: remote and eye (nothing visible) vs phone viewfinder showing the LED flashing; spectrum bar with visible band and infrared just past red; silicon sensor grid lighting up through a filter; pulse train decoding into a button code",
+  "hook_score": 77.8,
+  "script": "Your eyes can't see this remote blinking. Your camera can. Point a TV remote at your phone camera and press a button: the tip flickers purple-white. The remote sends infrared, light just past red that human eyes can't detect. Camera sensors are made of silicon, which still reacts to near-infrared. Phones filter most of it out, but some gets through. Those flickers are a code. Each button sends its own pattern of pulses, and the TV reads it. Your remote talks in light.",
+  "words": 83,
+  "status": "proposed",
+  "format": "remotion",
+  "ending": "implication",
+  "post_time": "18:00",
+  "proposed_by": "weekly review 2026-11-29",
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
  }
 ]
