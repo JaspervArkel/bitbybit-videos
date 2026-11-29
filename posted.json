@@ -313,5 +313,19 @@
   "note": "implication ending (default; E6 readout pending 29 Nov review): ends on tabs with walls + per-tab memory blocks, takeaway 'Your memory pays for WALLS'. 18:00 per entry post_time. 28.8 s. hook_type counterintuitive_claim (approved before rule 10; 1st of the week). Check: no real desktop Chrome reachable; local Chromium test (site isolation on, 10 tabs/10 sites, 3 embeds each from 6 sites) = 22 processes, shown on screen as '(our test)'. beats.py flags: beat 1 3.6 s and no number, beats 1-3 not concrete, no loop; length on target (29.5 s est.). IG caption ONE ASK warn left on purpose (implication).",
   "video": "https://raw.githubusercontent.com/JaspervArkel/bitbybit-videos/main/out/2026-11-29-chrome-processes/bitbybit-chrome-processes.mp4",
   "format": "remotion"
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "spinfall-devlog",
+  "scheduled": "2026-11-29T17:40:00+01:00",
+  "buffer": {
+   "youtube": "6b0c55627409e3e86292f6c6",
+   "tiktok": "6b0c556529c771e720bbdad7",
+   "instagram": "6b0c55707409e3e862930207"
+  },
+  "off_schedule": true,
+  "note": "OFF-SCHEDULE EXTRA, posted immediately on Jasper's request (not a backlog entry). Devlog about his own game Spinfall: 'I made a bot play my game 2,000+ times'. No narration, different visual style (custom Remotion project, not remotion/studio), CTA 'Comment TILT' to recruit Play Store testers. Exclude from experiment arms and tag comparisons in the weekly review; report it separately. Posted 20 min before chrome-processes (18:00), which may affect that post's early numbers. 32.8 s.",
+  "video": "https://raw.githubusercontent.com/JaspervArkel/bitbybit-videos/main/out/2026-11-29-spinfall-devlog/bitbybit-spinfall-devlog.mp4",
+  "format": "remotion-custom"
  }
 ]
