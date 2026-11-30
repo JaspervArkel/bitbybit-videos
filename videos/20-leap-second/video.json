@@ -1,0 +1,21 @@
+{
+ "title": "The minute that had 61 seconds",
+ "captions": [
+  {"text": "This minute had !61 seconds.!", "say": "This minute had sixty-one seconds.", "hide": true},
+  {"text": "On *June 30, 2012,*", "say": "On June thirtieth, twenty twelve,"},
+  {"text": "official clocks went from *23:59:59*", "say": "official clocks went from twenty-three, fifty-nine, fifty-nine"},
+  {"text": "to !23:59:60.!", "say": "to twenty-three, fifty-nine, sixty."},
+  {"text": "A *leap second,*"},
+  {"text": "added because *Earth's spin* doesn't keep perfect time."},
+  {"text": "Lots of software assumed a minute"},
+  {"text": "can't have !61 seconds.!", "say": "can't have sixty-one seconds."},
+  {"text": "A !Linux bug! left servers spinning at full power,"},
+  {"text": "and *Reddit,* *LinkedIn* and an airline booking system went !down.!"},
+  {"text": "Google now *smears* the extra second across many hours,"},
+  {"text": "so its clocks never show *sixty.*"},
+  {"text": "And timekeepers have voted to *scrap leap seconds* by *2035.*", "say": "And timekeepers have voted to scrap leap seconds by twenty thirty-five."}
+ ],
+ "cover": 0.5,
+ "tail": 2.4,
+ "check": "30 Nov run: leap second 2012-06-30T23:59:60Z confirmed by IERS Bulletin C 43 (Jan 2012), as forwarded on the time-nuts list and applied in the IANA tz 'leapseconds' file (tzdata 2011n patch)."
+}

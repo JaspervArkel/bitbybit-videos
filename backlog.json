@@ -533,14 +533,19 @@
   "post_time": "18:00",
   "visual_plan": "remotion: big clock face with 61 ticks+seconds counter 59->60+server rack overheating",
   "script": "This minute had 61 seconds. On June 30, 2012, official clocks went from 23:59:59 to 23:59:60. A leap second, added because Earth's spin doesn't keep perfect time. Lots of software assumed a minute can't have 61 seconds. A Linux bug left servers spinning at full power, and Reddit, LinkedIn and an airline booking system went down. Google now smears the extra second across many hours, so its clocks never show sixty. And timekeepers have voted to scrap leap seconds by 2035.",
-  "status": "approved",
+  "status": "rendered",
   "format": "remotion",
   "words": 81,
   "hook_score": 47.6,
   "proposed_by": "weekly review 2026-11-15",
   "post_time_note": "E7 closed 29 Nov (H6 not supported); 18:00 kept.",
   "approved_on": "2026-11-23",
-  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged."
+  "ending_note": "Set by weekly review 2026-11-29: E6 closed (comment_prompt not supported); E8 loop test, even n = loop, odd n = implication. Script unchanged.",
+  "length_s": 33.6,
+  "visual": "remotion: 61-tick dial+second counter+UTC digital clock 23:59:60+globe+atomic/Earth tracks+time.rules window+server rack CPU meters+Linux bug+site cards DOWN+smear graph+smeared clock+ballot box+SCRAP stamp+2035 timeline; loop back to frame-0 dial",
+  "spec": "videos/20-leap-second/video.json",
+  "video": "out/2026-11-30-leap-second/bitbybit-leap-second.mp4",
+  "check_result": "30 Nov: 2012-06-30T23:59:60 UTC leap second confirmed (IERS Bulletin C 43, Jan 2012, via time-nuts forward and IANA tz leapseconds patch)."
  },
  {
   "n": 21,

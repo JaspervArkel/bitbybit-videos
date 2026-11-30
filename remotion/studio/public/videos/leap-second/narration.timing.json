@@ -1,0 +1,67 @@
+[
+ {
+  "s": 0.15,
+  "e": 1.78,
+  "text": "This minute had sixty-one seconds."
+ },
+ {
+  "s": 2.1,
+  "e": 3.722,
+  "text": "On June thirtieth, twenty twelve,"
+ },
+ {
+  "s": 4.042,
+  "e": 7.215,
+  "text": "official clocks went from twenty-three, fifty-nine, fifty-nine"
+ },
+ {
+  "s": 7.535,
+  "e": 9.39,
+  "text": "to twenty-three, fifty-nine, sixty."
+ },
+ {
+  "s": 9.71,
+  "e": 10.605,
+  "text": "A leap second,"
+ },
+ {
+  "s": 10.925,
+  "e": 13.423,
+  "text": "added because Earth's spin doesn't keep perfect time."
+ },
+ {
+  "s": 13.743,
+  "e": 15.122,
+  "text": "Lots of software assumed a minute"
+ },
+ {
+  "s": 15.442,
+  "e": 16.861,
+  "text": "can't have sixty-one seconds."
+ },
+ {
+  "s": 17.181,
+  "e": 19.468,
+  "text": "A Linux bug left servers spinning at full power,"
+ },
+ {
+  "s": 19.788,
+  "e": 23.004,
+  "text": "and Reddit, LinkedIn and an airline booking system went down."
+ },
+ {
+  "s": 23.324,
+  "e": 26.227,
+  "text": "Google now smears the extra second across many hours,"
+ },
+ {
+  "s": 26.547,
+  "e": 28.196,
+  "text": "so its clocks never show sixty."
+ },
+ {
+  "s": 28.516,
+  "e": 32.305,
+  "text": "And timekeepers have voted to scrap leap seconds by twenty thirty-five."
+ }
+]

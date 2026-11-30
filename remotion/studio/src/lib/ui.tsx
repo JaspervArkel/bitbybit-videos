@@ -53,8 +53,9 @@ export const shake = (t: number, at: number, amp = 16, d = 0.45) =>
   t < at || t > at + d ? 0 : Math.sin((t - at) * 75) * amp * (1 - (t - at) / d);
 
 // ---------- background ----------
-export const Background: React.FC<{ retro: number }> = ({ retro }) => {
-  const t = useT();
+export const Background: React.FC<{ retro: number; time?: number }> = ({ retro, time }) => {
+  const now = useT();
+  const t = time ?? now; // `time` freezes the background (e.g. loop endings return to the frame-0 look)
   return (
     <div style={{ position: "absolute", inset: 0, background: C.navy, overflow: "hidden" }}>
       <div
