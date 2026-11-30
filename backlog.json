@@ -931,12 +931,13 @@
   "hook_score": 50.6,
   "script": "Level 256 of Pac-Man breaks the game in half. The game stores your level in one byte, eight bits, which can only count from 0 to 255. On level 256 that byte rolls over to zero. The routine that draws the fruit icons at the bottom then loops far too many times. It sprays garbage tiles across the right half of the maze. The dots hidden under that mess can never be eaten. So the level can't be cleared. That's the real end of Pac-Man.",
   "words": 85,
-  "status": "proposed",
+  "status": "approved",
   "format": "remotion",
   "ending": "implication",
   "post_time": "18:00",
   "proposed_by": "weekly review 2026-11-29",
-  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication",
+  "approved_on": "2026-11-30"
  },
  {
   "n": 30,
@@ -973,12 +974,13 @@
   "hook_score": 52.4,
   "script": "The scan looked perfect. The numbers were wrong. In 2013, computer scientist David Kriesel scanned a building plan on a Xerox copier. Three rooms of different sizes all came out as 14.13 square meters. To make files smaller, the copier cut the page into tiny patches. When two patches looked alike, it stored one and reused it. So digits from one room were pasted onto the others, sharp and clean. Xerox shipped a fix. Nothing on the page looked broken. That was the danger.",
   "words": 84,
-  "status": "proposed",
+  "status": "approved",
   "format": "remotion",
   "ending": "loop",
   "post_time": "18:00",
   "proposed_by": "weekly review 2026-11-29",
-  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication",
+  "approved_on": "2026-11-30"
  },
  {
   "n": 31,
@@ -1015,12 +1017,13 @@
   "hook_score": 50.6,
   "script": "19 billion switches fit on this fingernail-sized chip. Apple's A17 Pro, from the iPhone 15 Pro, holds about 19 billion transistors. Earth has about 8 billion people, so everyone could get two. A transistor is a tiny switch. On means 1, off means 0. Billions of them flipping in step add numbers, draw your screen and play your music. They are packed so tightly that about a thousand fit side by side across one human hair. Your phone is a city of switches.",
   "words": 83,
-  "status": "proposed",
+  "status": "approved",
   "format": "remotion",
   "ending": "implication",
   "post_time": "18:00",
   "proposed_by": "weekly review 2026-11-29",
-  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication",
+  "approved_on": "2026-11-30"
  },
  {
   "n": 32,
@@ -1056,12 +1059,13 @@
   "hook_score": 84.4,
   "script": "10 comes before 2, and your computer means it. Many programs sort file names as text, not numbers, comparing one character at a time from the left. File 10 and file 2 differ at the first digit. 1 beats 2. So file 10 wins. The program never reads 10 as ten. Windows Explorer avoids this with natural sorting, which treats a run of digits as one whole number. Everywhere else, add leading zeros: 01, 02, 10. Then text order and number order agree.",
   "words": 83,
-  "status": "proposed",
+  "status": "approved",
   "format": "remotion",
   "ending": "loop",
   "post_time": "18:00",
   "proposed_by": "weekly review 2026-11-29",
-  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication",
+  "approved_on": "2026-11-30"
  },
  {
   "n": 33,
@@ -1099,12 +1103,13 @@
   "hook_score": 54.8,
   "script": "Ask an AI for 3:45. You'll often get 10:10. Image models learn from millions of pictures, and product photos of watches and clocks are nearly always set to 10:10. The hands frame the logo and look like a smile. The model never learned to read time. It learned what clocks usually look like. So the most common picture wins, even when you ask for another time. A 2026 study found that changing the prompt barely moved the hands. Showing it an example image did.",
   "words": 84,
-  "status": "proposed",
+  "status": "approved",
   "format": "remotion",
   "ending": "implication",
   "post_time": "18:00",
   "proposed_by": "weekly review 2026-11-29",
-  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication",
+  "approved_on": "2026-11-30"
  },
  {
   "n": 34,
@@ -1141,12 +1146,13 @@
   "hook_score": 62.6,
   "script": "There's no Dutch flag in Unicode. Just N and L. Unicode, the standard that gives every character a number, has no single code for any country flag. Instead it has 26 special letters, A to Z. Your phone sends two of them: N and L, the country code for the Netherlands. When the font sees that pair, it draws the flag. If it can't, you see the letters. Windows does exactly that, because its emoji font has no country flags. Your flag is a spelling.",
   "words": 85,
-  "status": "proposed",
+  "status": "approved",
   "format": "remotion",
   "ending": "loop",
   "post_time": "18:00",
   "proposed_by": "weekly review 2026-11-29",
-  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication",
+  "approved_on": "2026-11-30"
  },
  {
   "n": 35,
@@ -1183,11 +1189,12 @@
   "hook_score": 77.8,
   "script": "Your eyes can't see this remote blinking. Your camera can. Point a TV remote at your phone camera and press a button: the tip flickers purple-white. The remote sends infrared, light just past red that human eyes can't detect. Camera sensors are made of silicon, which still reacts to near-infrared. Phones filter most of it out, but some gets through. Those flickers are a code. Each button sends its own pattern of pulses, and the TV reads it. Your remote talks in light.",
   "words": 83,
-  "status": "proposed",
+  "status": "approved",
   "format": "remotion",
   "ending": "implication",
   "post_time": "18:00",
   "proposed_by": "weekly review 2026-11-29",
-  "ending_note": "E8 (tests H10): even n = loop, odd n = implication"
+  "ending_note": "E8 (tests H10): even n = loop, odd n = implication",
+  "approved_on": "2026-11-30"
  }
 ]
