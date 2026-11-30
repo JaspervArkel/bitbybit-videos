@@ -96,4 +96,5 @@ Each backlog entry's `post_time` decides when it goes out: "18:00" = 18:00 Europ
 2026-11-27 scheduled microwave-wifi 18:00 implication
 2026-11-28 scheduled quartz-32768 18:00 implication
 2026-11-29 scheduled chrome-processes 18:00 implication
+2026-11-30 scheduled leap-second 18:00 loop
 - 2026-11-29: Third weekly review. E6 closed (question ending: 2 comments total, no likes gap; H3 not supported) and E7 closed (01:00+1 lost views on YouTube and TikTok, won on Instagram; TikTok fell for 18:00 posts too; H6 not supported, 18:00 kept). H9 moved to evidence (n=7 vs 7, held on new videos); rule 10 tightened to 1 counterintuitive hook per week. Rule 6: default ending implication. Started E8 (loop ending, H10) on approved entries 20–28 (ending tag only, scripts unchanged). Proposed 7 topics for 9–15 Dec (pillars A, B, C, D, E, E, F; 0 counterintuitive hooks). No retention screenshots in analytics/.

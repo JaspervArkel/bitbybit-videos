@@ -327,5 +327,20 @@
   "note": "OFF-SCHEDULE EXTRA, posted immediately on Jasper's request (not a backlog entry). Devlog about his own game Spinfall: 'I made a bot play my game 2,000+ times'. No narration, different visual style (custom Remotion project, not remotion/studio), CTA 'Comment TILT' to recruit Play Store testers. Exclude from experiment arms and tag comparisons in the weekly review; report it separately. Posted 20 min before chrome-processes (18:00), which may affect that post's early numbers. 32.8 s.",
   "video": "https://raw.githubusercontent.com/JaspervArkel/bitbybit-videos/main/out/2026-11-29-spinfall-devlog/bitbybit-spinfall-devlog.mp4",
   "format": "remotion-custom"
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "leap-second",
+  "scheduled": "2026-11-30T18:00:00+01:00",
+  "buffer": {
+   "youtube": "6b0d71081641148c7b96bea8",
+   "tiktok": "6b0d7109dd175526b445ca77",
+   "instagram": "6b0d71091641148c7b96bf16"
+  },
+  "video": "https://raw.githubusercontent.com/JaspervArkel/bitbybit-videos/main/out/2026-11-30-leap-second/bitbybit-leap-second.mp4",
+  "format": "remotion",
+  "ending": "loop",
+  "length_s": 33.6,
+  "note": "First E8 loop ending: returns to the exact frame-0 dial ~0.5 s after the last word and holds 0.5 s. Instagram ONE ASK warning left as is (no CTA in E8)."
  }
 ]

@@ -533,7 +533,7 @@
   "post_time": "18:00",
   "visual_plan": "remotion: big clock face with 61 ticks+seconds counter 59->60+server rack overheating",
   "script": "This minute had 61 seconds. On June 30, 2012, official clocks went from 23:59:59 to 23:59:60. A leap second, added because Earth's spin doesn't keep perfect time. Lots of software assumed a minute can't have 61 seconds. A Linux bug left servers spinning at full power, and Reddit, LinkedIn and an airline booking system went down. Google now smears the extra second across many hours, so its clocks never show sixty. And timekeepers have voted to scrap leap seconds by 2035.",
-  "status": "rendered",
+  "status": "scheduled",
   "format": "remotion",
   "words": 81,
   "hook_score": 47.6,
