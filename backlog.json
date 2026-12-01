@@ -580,7 +580,7 @@
   "post_time": "18:00",
   "visual_plan": "remotion: QR code tearing+phone scanner+highlighted check blocks rebuilding",
   "script": "Rip off a corner. The QR code still scans. Next to your link, a QR code stores extra check data, made with math called Reed-Solomon codes. That data is spread across the whole square, so the scanner can rebuild pieces that are missing. At the highest setting, up to thirty percent of the data can be restored. That's why a logo in the middle doesn't break it. Just don't touch the big squares in the other three corners. The scanner needs them.",
-  "status": "rendered",
+  "status": "scheduled",
   "format": "remotion",
   "words": 82,
   "hook_score": 52.4,

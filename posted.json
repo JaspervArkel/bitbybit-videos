@@ -342,5 +342,20 @@
   "ending": "loop",
   "length_s": 33.6,
   "note": "First E8 loop ending: returns to the exact frame-0 dial ~0.5 s after the last word and holds 0.5 s. Instagram ONE ASK warning left as is (no CTA in E8)."
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "qr-damage",
+  "scheduled": "2026-12-01T18:00:00+01:00",
+  "buffer": {
+   "youtube": "6b0ec3255d4fcbed98b7c144",
+   "tiktok": "6b0ec326716219449db57859",
+   "instagram": "6b0ec3269618b07d07071cbe"
+  },
+  "video": "https://raw.githubusercontent.com/JaspervArkel/bitbybit-videos/main/out/2026-12-01-qr-damage/bitbybit-qr-damage.mp4",
+  "format": "remotion",
+  "ending": "implication",
+  "length_s": 26.6,
+  "note": "Check passed: exact on-screen level-H matrix decodes torn (13% of modules, bottom-right) and with a centre logo (zxing-cpp + OpenCV). Instagram ONE ASK warning left as is (implication arm of E8, no CTA). beats.py flags: hook beat 3.3 s, beats 5-7 no number, no loop."
  }
 ]
