@@ -1,0 +1,20 @@
+{
+ "title": "A torn QR code still scans",
+ "captions": [
+  {"text": "Rip off a corner. The QR code !still scans.!", "hide": true},
+  {"text": "Next to your *link,*"},
+  {"text": "a QR code stores extra *check data,*"},
+  {"text": "made with math called *Reed-Solomon codes.*", "say": "made with math called Reed Solomon codes."},
+  {"text": "That data is *spread* across the whole square,"},
+  {"text": "so the scanner can !rebuild! pieces that are missing."},
+  {"text": "At the *highest setting,*"},
+  {"text": "up to *30%* of the data can be restored.", "say": "up to thirty percent of the data can be restored."},
+  {"text": "That's why a *logo* in the middle doesn't break it."},
+  {"text": "Just don't touch the !big squares!"},
+  {"text": "in the other three corners."},
+  {"text": "The scanner *needs them.*"}
+ ],
+ "cover": 0.5,
+ "tail": 1.6,
+ "check": "1 Dec run: generated a version-3 QR code (29x29, error correction level H, 'https://example.com') with python qrcode; tore the bottom-right corner (the corner without a finder pattern, jagged edge, 13% of modules removed) and it decoded with both zxing-cpp and OpenCV; also decoded with a 7x7 blank logo in the centre (6% of modules). A straight-edge tear scanned up to 18% of the area and failed from 20%. Level H = ~30% of codewords (ISO/IEC 18004), wording kept as 'of the data'. The video shows this exact matrix (remotion/studio/src/videos/qr-damage/qr.json)."
+}

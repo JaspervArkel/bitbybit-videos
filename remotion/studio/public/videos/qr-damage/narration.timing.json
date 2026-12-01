@@ -1,0 +1,62 @@
+[
+ {
+  "s": 0.15,
+  "e": 2.609,
+  "text": "Rip off a corner. The QR code still scans."
+ },
+ {
+  "s": 2.929,
+  "e": 3.811,
+  "text": "Next to your link,"
+ },
+ {
+  "s": 4.131,
+  "e": 6.333,
+  "text": "a QR code stores extra check data,"
+ },
+ {
+  "s": 6.653,
+  "e": 8.775,
+  "text": "made with math called Reed Solomon codes."
+ },
+ {
+  "s": 9.095,
+  "e": 11.038,
+  "text": "That data is spread across the whole square,"
+ },
+ {
+  "s": 11.358,
+  "e": 13.657,
+  "text": "so the scanner can rebuild pieces that are missing."
+ },
+ {
+  "s": 13.977,
+  "e": 14.961,
+  "text": "At the highest setting,"
+ },
+ {
+  "s": 15.281,
+  "e": 17.707,
+  "text": "up to thirty percent of the data can be restored."
+ },
+ {
+  "s": 18.027,
+  "e": 20.123,
+  "text": "That's why a logo in the middle doesn't break it."
+ },
+ {
+  "s": 20.443,
+  "e": 21.974,
+  "text": "Just don't touch the big squares"
+ },
+ {
+  "s": 22.294,
+  "e": 23.465,
+  "text": "in the other three corners."
+ },
+ {
+  "s": 23.785,
+  "e": 24.869,
+  "text": "The scanner needs them."
+ }
+]
